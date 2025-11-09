@@ -1,0 +1,13 @@
+{
+  "name": "@modsynth/auth-client",
+  "version": "0.1.0",
+  "description": "Authentication client for frontend (JWT + OAuth2.0)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {"build": "tsc", "test": "echo \"No tests yet\" && exit 0"},
+  "keywords": ["auth", "jwt", "oauth", "authentication"],
+  "author": "Modsynth Team",
+  "license": "MIT",
+  "peerDependencies": {"react": "^18.0.0"},
+  "dependencies": {"@modsynth/api-client": "*"}
+}
