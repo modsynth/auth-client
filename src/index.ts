@@ -54,4 +54,13 @@ export class AuthClient {
   }
 }
 
+// Utilities
+export {
+  decodeJWT,
+  isTokenExpired,
+  getTokenExpiresIn,
+  tokenStorage,
+} from './utils';
+export type { JWTPayload } from './utils';
+
 export default AuthClient;
